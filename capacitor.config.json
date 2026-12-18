@@ -1,0 +1,8 @@
+{
+  "appId": "com.mall.expirytracker",
+  "appName": "راصد الصلاحية",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
